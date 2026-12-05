@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111326">
+  <meta name="description" content="Diana Zhukova-Zahurska — Full-Stack Developer portfolio.">
+  <title>Diana Zhukova-Zahurska | Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/images/campfire-frames.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <audio id="background-music" loop preload="metadata" src="assets/audio/background-music.mp3"></audio>
+
+  <div class="music-controls" role="group" aria-label="Background music controls">
+    <button class="music-btn" id="music-toggle" type="button" aria-label="Увімкнути музику" aria-pressed="false" title="Увімкнути / вимкнути музику">
+      <span class="music-note" aria-hidden="true">♫</span>
+      <span class="music-label">MUSIC OFF</span>
+    </button>
+    <div class="volume-wrap">
+      <button class="music-btn volume-toggle" id="volume-toggle" type="button" aria-controls="volume-panel" aria-expanded="false" aria-label="Показати гучність" title="Гучність"><span aria-hidden="true">VOL</span></button>
+      <div class="volume-panel" id="volume-panel" hidden>
+        <label for="music-volume">VOLUME <output id="volume-value">35%</output></label>
+        <input id="music-volume" type="range" min="0" max="100" step="1" value="35">
+      </div>
+    </div>
+  </div>
+
+  <div class="scene" aria-hidden="true"></div>
+  <div class="lantern-light" aria-hidden="true"><span class="lantern-flame"></span></div>
+  <div class="campfire-animation" aria-hidden="true"></div>
+  <div class="thought" data-state="waiting" aria-hidden="true">
+    <span class="wait">...</span>
+    <span class="typing">&lt;/&gt;</span>
+  </div>
+
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">&lt;/&gt;</span>
+        <strong>DIANA ZHUKOVA-ZAHURSKA</strong>
+      </div>
+      <nav class="topnav" aria-label="Main navigation">
+        <button class="active" type="button" data-target="profile" aria-current="page">Profile</button>
+        <button type="button" data-target="stack">Tech Stack</button>
+        <button type="button" data-target="experience">Work Experience</button>
+        <button type="button" data-target="education">Education</button>
+        <button type="button" data-target="languages">Languages</button>
+        <button type="button" data-target="contact">Contact</button>
+      </nav>
+    </header>
+
+    <section class="hero" aria-label="Introduction">
+      <div class="eyebrow">PROFESSIONAL PORTFOLIO</div>
+      <h1>Full-Stack Developer</h1>
+      <p>Building reliable applications. Creating meaningful experiences.</p>
+      <div class="status">OPEN TO NEW OPPORTUNITIES</div>
+    </section>
+
+    <main class="panel">
+      <section class="section active" id="profile" aria-labelledby="profile-title">
+        <div class="section-head">
+          <div><h2 id="profile-title">Profile</h2></div>
+        </div>
+        <div class="profile">
+          <div class="avatar" aria-hidden="true"></div>
+          <div class="profile-copy">
+            <p>I'm a Full-Stack Developer with hands-on experience developing and maintaining web applications for real-world projects. My work spans both backend and frontend development, using Java, Spring Boot, React, and TypeScript to build and integrate application features.</p>
+            <p>I enjoy understanding how systems work as a whole, solving practical problems, and turning requirements into reliable software.</p>
+            <p>With a background in Computer Science and experience working in an Agile development team, I'm looking to contribute to meaningful projects, take on new challenges, and continue growing as a developer.</p>
+          </div>
+        </div>
+        <div class="approach">
+          <h3>My approach</h3>
+          <p class="sub">I value thoughtful problem-solving, clean and maintainable code, continuous learning, and open collaboration. I believe good software comes from understanding the problem, considering different perspectives, and paying attention to the details.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Areas of Interest</h3>
+            <p>Full-stack engineering, backend architecture, modern frontend development, database design, and building reliable, user-focused applications.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="stack" aria-labelledby="stack-title">
+        <div class="section-head"><div><h2 id="stack-title">Technical Skills</h2></div></div>
+        <div class="tech-list">
+          <article class="tech-card open">
+            <button class="tech-toggle" type="button" aria-expanded="true"><span><strong>BACKEND</strong><small>Server-side development</small></span><span class="chev" aria-hidden="true">⌄</span></button>
+            <div class="tech-body"><p class="tech-items">Java 21 <span>▪</span> Java 17 <span>▪</span> Spring Data <span>▪</span> Spring Boot <span>▪</span> JPA <span>▪</span> Spring Security <span>▪</span> Hibernate <span>▪</span> REST API <span>▪</span> JSON <span>▪</span> XML</p></div>
+          </article>
+          <article class="tech-card">
+            <button class="tech-toggle" type="button" aria-expanded="false"><span><strong>DATABASES</strong><small>Data storage &amp; persistence</small></span><span class="chev" aria-hidden="true">⌄</span></button>
+            <div class="tech-body"><p class="tech-items">PostgreSQL <span>▪</span> MySQL <span>▪</span> Oracle</p></div>
+          </article>
+          <article class="tech-card">
+            <button class="tech-toggle" type="button" aria-expanded="false"><span><strong>TESTING</strong><small>Testing &amp; quality assurance</small></span><span class="chev" aria-hidden="true">⌄</span></button>
+            <div class="tech-body"><p class="tech-items">JUnit</p></div>
+          </article>
+          <article class="tech-card">
+            <button class="tech-toggle" type="button" aria-expanded="false"><span><strong>FRONTEND</strong><small>Client-side development</small></span><span class="chev" aria-hidden="true">⌄</span></button>
+            <div class="tech-body"><p class="tech-items">React <span>▪</span> TypeScript <span>▪</span> JavaScript <span>▪</span> HTML <span>▪</span> CSS <span>▪</span> Bootstrap 5</p></div>
+          </article>
+          <article class="tech-card">
+            <button class="tech-toggle" type="button" aria-expanded="false"><span><strong>MESSAGING &amp; CLOUD</strong><small>Integration &amp; cloud services</small></span><span class="chev" aria-hidden="true">⌄</span></button>
+            <div class="tech-body"><p class="tech-items">Kafka (basic) <span>▪</span> AWS (basic)</p></div>
+          </article>
+          <article class="tech-card">
+            <button class="tech-toggle" type="button" aria-expanded="false"><span><strong>TOOLS &amp; CI/CD</strong><small>Development workflow &amp; automation</small></span><span class="chev" aria-hidden="true">⌄</span></button>
+            <div class="tech-body"><p class="tech-items">Git <span>▪</span> Jenkins <span>▪</span> Gradle <span>▪</span> Maven <span>▪</span> Bitbucket <span>▪</span> Jira <span>▪</span> Docker</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="section-head"><div><h2 id="experience-title">Work Experience</h2></div><span class="pill">Junior Full-Stack Developer</span></div>
+        <article class="timeline-card">
+          <div class="meta">APR 2024 — MAR 2026 <span aria-hidden="true">•</span> WARSAW, POLAND</div>
+          <h3>The Source Scholars</h3>
+          <p>Worked on web applications for small business clients, contributing to both backend and frontend development and maintaining existing production code.</p>
+          <ul class="experience-list">
+            <li>Implemented backend features and REST API endpoints using Java, Spring Boot, and PostgreSQL.</li>
+            <li>Developed UI components with React and TypeScript and integrated them with backend services.</li>
+            <li>Fixed bugs and modified existing code in production applications.</li>
+            <li>Collaborated in an Agile team using Git, Bitbucket, Jira, Jenkins, and Docker.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section" id="education" aria-labelledby="education-title">
+        <div class="section-head"><div><h2 id="education-title">Education</h2></div><span class="pill">VIZJA University</span></div>
+        <article class="timeline-card">
+          <div class="meta">2020 — 2026 <span aria-hidden="true">•</span> WARSAW, POLAND</div>
+          <h3>Engineer's Degree in Computer Science</h3>
+          <p>Specialization: Web Applications, Artificial Intelligence, and Data Science.</p>
+          <p>Grade average: 4.24/5.0.</p>
+        </article>
+      </section>
+
+      <section class="section" id="languages" aria-labelledby="languages-title">
+        <div class="section-head"><div><h2 id="languages-title">Languages</h2></div></div>
+        <div class="card language-list">
+          <div class="language"><h3>English:  <span>B2 — Upper-Intermediate</span></h3></div>
+          <div class="language"><h3>Polish:  <span>C1 — Advanced</span></h3></div>
+          <div class="language"><h3>Ukrainian: <span>Native</span></h3></div>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="section-head">
+          <div><h2 id="contact-title">Contact</h2><p class="sub">Have a project in mind or an opportunity to discuss? I'd be glad to hear from you. Feel free to get in touch.</p></div>
+          <span class="pill">LET'S CONNECT!</span>
+        </div>
+        <div class="cards contact-cards">
+          <article class="card contact-card"><h3>Email: <a class="contact-link" data-copy="zhukova.zahurska.diana@gmail.com" href="mailto:zhukova.zahurska.diana@gmail.com">zhukova.zahurska.diana@gmail.com</a></h3></article>
+          <article class="card contact-card"><h3>LinkedIn: <a class="contact-link" data-copy="https://www.linkedin.com/in/diana-zhukova-zahurska/" href="https://www.linkedin.com/in/diana-zhukova-zahurska/" target="_blank" rel="noopener noreferrer">linkedin.com/in/diana-zhukova-zahurska</a></h3></article>
+          <article class="card contact-card"><h3>GitHub: <a class="contact-link" data-copy="https://github.com/Diana00-del" href="https://github.com/Diana00-del" target="_blank" rel="noopener noreferrer">github.com/Diana00-del</a></h3></article>
+        </div>
+      </section>
+
+      <footer class="footer"><span class="footer-note">✦ “EVERY SKILL IS A TOOL. EVERY PROJECT, A NEW PATH TO EXPLORE.”</span></footer>
+    </main>
+  </div>
+
+  <script defer src="js/main.js"></script>
+  <script defer src="js/music.js"></script>
+</body>
+</html>
